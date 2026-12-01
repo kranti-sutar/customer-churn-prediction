@@ -1,0 +1,4 @@
+Model,Search_Method,Best_CV_F1,Best_Hyperparameters,Test_Accuracy,Test_Precision,Test_Recall,Test_F1-score,Test_ROC-AUC
+Logistic Regression,GridSearchCV,0.4532325924715934,"{""model__C"": 10}",0.859375,0.7266187050359713,0.3506944444444444,0.47306791569086654,0.8556804708672087
+Decision Tree,GridSearchCV,0.4136091241066784,"{""model__criterion"": ""entropy"", ""model__max_depth"": null, ""model__min_samples_leaf"": 5, ""model__min_samples_split"": 20}",0.8125,0.47413793103448276,0.3819444444444444,0.4230769230769231,0.7042696159383468
+Random Forest,RandomizedSearchCV,0.353317801321238,"{""model__max_depth"": null, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 2, ""model__n_estimators"": 300}",0.845,0.717391304347826,0.22916666666666666,0.3473684210526316,0.8331586636178864

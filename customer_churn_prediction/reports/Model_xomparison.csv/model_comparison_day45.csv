@@ -1,0 +1,6 @@
+Metric,Logistic Regression,Decision Tree
+Accuracy,0.859375,0.769375
+Precision,0.726619,0.363636
+Recall,0.350694,0.375000
+F1-score,0.473068,0.369231
+ROC-AUC,0.855575,0.615473

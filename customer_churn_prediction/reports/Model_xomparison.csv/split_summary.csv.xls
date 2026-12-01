@@ -1,0 +1,4 @@
+Dataset,Total Records,No Churn Count,Churn Count,No Churn %,Churn %
+Original,8000,6560,1440,82,18
+Training,6400,5248,1152,82,18
+Testing,1600,1312,288,82,18
